@@ -28,4 +28,4 @@ pun.butrach@gmail.com
 
 [Lawnchair]: https://lawnchair.app
 [ReVanced]: https://revanced.app
-[CVE]: https://www.cve.org/CVERecord?id=CVE-2023-52075
+[CVE-2023-52075]: https://www.cve.org/CVERecord?id=CVE-2023-52075
